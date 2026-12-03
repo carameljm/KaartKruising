@@ -92810,5 +92810,361 @@
       }
     ],
     "validated_at": "2026-12-01T20:17:51.313141"
+  },
+  {
+    "match_id": 334,
+    "municipality": "Ronse",
+    "permit_data": {
+      "id": 1047337,
+      "projectnummer": "2026135861",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Het reli\u00ebf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Verbouwen en/of uitbreiden met functiewijziging en met wijziging van aantal woongelegenheden; Verbouwen en/of uitbreiden van bijgebouwen en niet overdekte lage constructies",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-01T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-02T00:00:00",
+      "vvo_huidige_toestand": "Ronse",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "lYpYwT03QG2EHrfOFpDpfA",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026135861",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026135861",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 23167.0,
+      "NR": "228",
+      "TYPE": "s",
+      "LENGTH": 742.755,
+      "GEMID": "202",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/202-D-015.sid",
+      "CEVI_OID": 23142,
+      "GEMEENTE": "Ronse",
+      "DETAILPLAN": "202-D-015",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6253001094749657,
+              50.7435174976062
+            ],
+            [
+              3.6256523509715115,
+              50.743705317667846
+            ],
+            [
+              3.625834004720637,
+              50.74356726566797
+            ],
+            [
+              3.6262408865783082,
+              50.743781043587184
+            ],
+            [
+              3.626338140808471,
+              50.74372717044321
+            ],
+            [
+              3.62640097156832,
+              50.74370522801946
+            ],
+            [
+              3.626457417757843,
+              50.743673922259525
+            ],
+            [
+              3.6264651507645578,
+              50.74366962899832
+            ],
+            [
+              3.6264504554409682,
+              50.743661660449455
+            ],
+            [
+              3.6260612840686264,
+              50.743450629682805
+            ],
+            [
+              3.6260182099458143,
+              50.74342727869329
+            ],
+            [
+              3.625993568290536,
+              50.743413906831755
+            ],
+            [
+              3.6254384710021648,
+              50.743112899498286
+            ],
+            [
+              3.6253001094749657,
+              50.7435174976062
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.6283203671464443,
+              50.74379063927175
+            ],
+            [
+              3.6283698494296823,
+              50.743896415210834
+            ],
+            [
+              3.628758264609545,
+              50.74417006183954
+            ],
+            [
+              3.629112419308604,
+              50.744415676918
+            ],
+            [
+              3.630038947391645,
+              50.74496970299811
+            ],
+            [
+              3.6304259903190377,
+              50.74521552138142
+            ],
+            [
+              3.631088929071888,
+              50.74569022788252
+            ],
+            [
+              3.631475385471021,
+              50.74597428326477
+            ],
+            [
+              3.6317947914944457,
+              50.74622430656403
+            ],
+            [
+              3.6320396605074703,
+              50.74645184051568
+            ]
+          ],
+          [
+            [
+              3.6218086268123106,
+              50.742642503077406
+            ],
+            [
+              3.6220743710932015,
+              50.74270098597265
+            ],
+            [
+              3.623040485953855,
+              50.742938929265414
+            ],
+            [
+              3.6242539143902586,
+              50.74324681449175
+            ],
+            [
+              3.6252089466801656,
+              50.743493941762345
+            ],
+            [
+              3.6259912690056786,
+              50.74369013066619
+            ],
+            [
+              3.6263513204332036,
+              50.74379208233833
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-03T01:28:21.381879"
+  },
+  {
+    "match_id": 335,
+    "municipality": "Kruisem",
+    "permit_data": {
+      "id": 1048635,
+      "projectnummer": "2026139522",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-01T00:00:00",
+      "huidige_toestand": "Stopgezet",
+      "datum_huidige_toestand": "2026-12-01T00:00:00",
+      "vvo_huidige_toestand": "Kruisem",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "r-qVMMxYRHW-wPkQkam7iQ",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026139522",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026139522",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 33095.0,
+      "NR": "64",
+      "TYPE": "s",
+      "LENGTH": 387.442,
+      "GEMID": "289",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/289-D-005.sid",
+      "CEVI_OID": 33066,
+      "GEMEENTE": "Zingem",
+      "DETAILPLAN": "289-D-005",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.659968199126706,
+              50.900792384315444
+            ],
+            [
+              3.6598841631798438,
+              50.90062576429216
+            ],
+            [
+              3.6596013574252617,
+              50.90067765534553
+            ],
+            [
+              3.6595490101488517,
+              50.900687264205295
+            ],
+            [
+              3.659549685687349,
+              50.90068771777078
+            ],
+            [
+              3.6597263508434534,
+              50.900805569934676
+            ],
+            [
+              3.659733571020382,
+              50.900810396055654
+            ],
+            [
+              3.659974446201936,
+              50.90097108492132
+            ],
+            [
+              3.660045549469015,
+              50.90102906627247
+            ],
+            [
+              3.660091177721971,
+              50.90106626243074
+            ],
+            [
+              3.660104855980292,
+              50.90106329736713
+            ],
+            [
+              3.660082466049845,
+              50.90101892365156
+            ],
+            [
+              3.6600030674203268,
+              50.90086149227868
+            ],
+            [
+              3.659968199126706,
+              50.900792384315444
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.658592583729296,
+              50.89958772250124
+            ],
+            [
+              3.658918356936249,
+              50.899980235609235
+            ],
+            [
+              3.6590217048456024,
+              50.90005387029173
+            ],
+            [
+              3.6591994844458813,
+              50.90017430919181
+            ],
+            [
+              3.6592501632218273,
+              50.900216334933454
+            ],
+            [
+              3.659486276868678,
+              50.90060019266835
+            ],
+            [
+              3.6595403775956896,
+              50.900658463686604
+            ],
+            [
+              3.6598233776069,
+              50.900850228530906
+            ],
+            [
+              3.6603926664116337,
+              50.90125927183758
+            ],
+            [
+              3.6604250575353947,
+              50.901298869260366
+            ],
+            [
+              3.6604731553456107,
+              50.90139071104248
+            ],
+            [
+              3.660629003211904,
+              50.901750905979355
+            ],
+            [
+              3.660720558389957,
+              50.90199945857547
+            ],
+            [
+              3.6608046104481584,
+              50.90225955640332
+            ],
+            [
+              3.6609104438843185,
+              50.902655373628875
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-03T01:28:21.381909"
   }
 ]
