@@ -93166,5 +93166,876 @@
       }
     ],
     "validated_at": "2026-12-03T01:28:21.381909"
+  },
+  {
+    "match_id": 336,
+    "municipality": "Oudenaarde",
+    "permit_data": {
+      "id": 1032584,
+      "projectnummer": "2026108103",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Nieuwbouw of aanleggen; Slopen of verwijderen; Verbouwen en/of uitbreiden zonder functiewijziging en zonder wijziging van aantal woongelegenheden; Verwijderen van vrijstaande gebouwen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-02T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-03T00:00:00",
+      "vvo_huidige_toestand": "Oudenaarde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "6eGnAwnMSdO79ynm1H2S2A",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026108103",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026108103",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": null,
+      "NR": "27",
+      "TYPE": "A",
+      "LENGTH": null,
+      "GEMID": "258",
+      "PLANID": "258-D-002",
+      "CEVI_OID": 12948,
+      "GEMEENTE": "Volkegem",
+      "DETAILPLAN": null,
+      "TYPE_LABEL": "Afschaffing",
+      "bron_bestand": "wijzigingen",
+      "IDWIJZIGIN": "258-00029",
+      "DATUM": "2000-10-19T02:00:00",
+      "LINK": "https://geodiensten.oost-vlaanderen.be/Bijlagen/Wijzigingen/258-00029-01.pdf"
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6219128118918325,
+              50.841416109703154
+            ],
+            [
+              3.6221760727415426,
+              50.84159015836236
+            ],
+            [
+              3.622229242150489,
+              50.84162531472766
+            ],
+            [
+              3.6222301884278783,
+              50.841624736397506
+            ],
+            [
+              3.622254179160796,
+              50.841609821774675
+            ],
+            [
+              3.6224550822250876,
+              50.84149112806489
+            ],
+            [
+              3.6221925905985457,
+              50.84127841003028
+            ],
+            [
+              3.6220426030795165,
+              50.8413505984151
+            ],
+            [
+              3.6220187289019963,
+              50.84136264593325
+            ],
+            [
+              3.6219128118918325,
+              50.841416109703154
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.621943243671217,
+              50.8412832435393
+            ],
+            [
+              3.622713940538257,
+              50.84219904968295
+            ],
+            [
+              3.6230072374489954,
+              50.84205604990463
+            ],
+            [
+              3.6232566454000676,
+              50.8422569671849
+            ],
+            [
+              3.623742472492165,
+              50.84267030661556
+            ],
+            [
+              3.6239430947820566,
+              50.842831509650566
+            ],
+            [
+              3.6242455515930683,
+              50.84303507894857
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-04T03:49:53.273286"
+  },
+  {
+    "match_id": 337,
+    "municipality": "Geraardsbergen",
+    "permit_data": {
+      "id": 1043310,
+      "projectnummer": "2026127188",
+      "project_type_code": "OMV2017_BIJST_MILV_EXPL",
+      "handeling_omschrijving": null,
+      "aanvrager": "Natuurlijk perso(o)n(en); Zabra Business Units (0437249175)",
+      "omschrijving_projecttype": "Verzoek tot bijstelling van de voorwaarden door exploitant of vergunninghouder",
+      "datum_indiening": "2026-12-02T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-03T00:00:00",
+      "vvo_huidige_toestand": "Geraardsbergen",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "e9M1YkECSBG5bFSeiFe9tw",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026127188",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026127188",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 20437.0,
+      "NR": "45",
+      "TYPE": "s",
+      "LENGTH": 280.641,
+      "GEMID": "175",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/175-D-008.sid",
+      "CEVI_OID": 20412,
+      "GEMEENTE": "Onkerzele",
+      "DETAILPLAN": "175-D-008",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.889283588673586,
+              50.77563197065114
+            ],
+            [
+              3.8892118177107786,
+              50.77556515215332
+            ],
+            [
+              3.88921086433802,
+              50.77556548986987
+            ],
+            [
+              3.8882139263560482,
+              50.775915987438445
+            ],
+            [
+              3.888524388599794,
+              50.77633771537555
+            ],
+            [
+              3.8890211881473005,
+              50.777013296543906
+            ],
+            [
+              3.889031041599296,
+              50.777027298113694
+            ],
+            [
+              3.889056632593407,
+              50.77706366791494
+            ],
+            [
+              3.8891018504729424,
+              50.777064841748874
+            ],
+            [
+              3.8892720875697266,
+              50.77706958333003
+            ],
+            [
+              3.889336323605259,
+              50.7770703044258
+            ],
+            [
+              3.889567827240389,
+              50.77706521837656
+            ],
+            [
+              3.8897979070632376,
+              50.77704815155344
+            ],
+            [
+              3.8900250163082974,
+              50.77701921451958
+            ],
+            [
+              3.8902476358458378,
+              50.77697858988153
+            ],
+            [
+              3.8904642596444226,
+              50.77692656818863
+            ],
+            [
+              3.890271489199077,
+              50.776753176414175
+            ],
+            [
+              3.890234611291571,
+              50.7767112230671
+            ],
+            [
+              3.8902064238465366,
+              50.77667914907403
+            ],
+            [
+              3.8901706814166808,
+              50.776638485889904
+            ],
+            [
+              3.890161738843978,
+              50.77662830882632
+            ],
+            [
+              3.8901481741455988,
+              50.77661253918143
+            ],
+            [
+              3.890078991234087,
+              50.776532139126104
+            ],
+            [
+              3.890055435145349,
+              50.77650476771872
+            ],
+            [
+              3.8900533191135365,
+              50.77650231383746
+            ],
+            [
+              3.8900496056075453,
+              50.77649800152277
+            ],
+            [
+              3.8900473916091247,
+              50.77649542138337
+            ],
+            [
+              3.890040958175848,
+              50.77648808636025
+            ],
+            [
+              3.889999316077647,
+              50.77644061168822
+            ],
+            [
+              3.8897232418004286,
+              50.77612581884715
+            ],
+            [
+              3.8895960754666525,
+              50.77598080517913
+            ],
+            [
+              3.8893729439577256,
+              50.77572636998566
+            ],
+            [
+              3.889283588673586,
+              50.77563197065114
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.8875110754671587,
+              50.77516459691485
+            ],
+            [
+              3.8875084909638384,
+              50.77523875545051
+            ],
+            [
+              3.887613572178123,
+              50.77532958068956
+            ],
+            [
+              3.8878855673738584,
+              50.77554161668453
+            ],
+            [
+              3.888177623097772,
+              50.775758368513735
+            ],
+            [
+              3.8898462663029587,
+              50.7770260766509
+            ],
+            [
+              3.8899108528033617,
+              50.77714570691992
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-04T03:49:53.273322"
+  },
+  {
+    "match_id": 338,
+    "municipality": "Horebeke",
+    "permit_data": {
+      "id": 1048699,
+      "projectnummer": "2026139000",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Bomen vellen die geen deel uitmaken van een bos en/of bodemreli\u00ebf wijzigen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-02T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-03T00:00:00",
+      "vvo_huidige_toestand": "Horebeke",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "B6NtxLJNQlKWf8Hpe7qtHg",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026139000",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026139000",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 25994.0,
+      "NR": "44",
+      "TYPE": "s",
+      "LENGTH": 279.845,
+      "GEMID": "227",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/227-D-002.sid",
+      "CEVI_OID": 25967,
+      "GEMEENTE": "St.-Kornelis-Horebeke",
+      "DETAILPLAN": "227-D-002",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6956713835526287,
+              50.835557895592316
+            ],
+            [
+              3.695649915590607,
+              50.835555111467784
+            ],
+            [
+              3.6955513223489307,
+              50.8355579621838
+            ],
+            [
+              3.6954252843913804,
+              50.83563047101254
+            ],
+            [
+              3.694473194855556,
+              50.83617819940315
+            ],
+            [
+              3.6944643914283444,
+              50.83618325509778
+            ],
+            [
+              3.694489164426181,
+              50.83620606996025
+            ],
+            [
+              3.6945058385084892,
+              50.83622143060921
+            ],
+            [
+              3.6945059786615033,
+              50.83622155727303
+            ],
+            [
+              3.6945131667350295,
+              50.836228179177205
+            ],
+            [
+              3.694514777980094,
+              50.836229671767654
+            ],
+            [
+              3.694522330376903,
+              50.836236628390665
+            ],
+            [
+              3.694522456463186,
+              50.83623674598371
+            ],
+            [
+              3.6945293643638424,
+              50.836243105570105
+            ],
+            [
+              3.6945294899350754,
+              50.836243259119875
+            ],
+            [
+              3.6945874676232533,
+              50.836312769486575
+            ],
+            [
+              3.694637008950239,
+              50.83636865660908
+            ],
+            [
+              3.694684356389879,
+              50.836413185846276
+            ],
+            [
+              3.69607109391857,
+              50.83581372046643
+            ],
+            [
+              3.6959294752043146,
+              50.83569903357995
+            ],
+            [
+              3.695802883876135,
+              50.83557493933096
+            ],
+            [
+              3.6958014527118226,
+              50.835574751327265
+            ],
+            [
+              3.6957694136080708,
+              50.83557060307826
+            ],
+            [
+              3.6957468403219025,
+              50.835567677785285
+            ],
+            [
+              3.6957445163907803,
+              50.83556737678294
+            ],
+            [
+              3.69571570819029,
+              50.83556364260097
+            ],
+            [
+              3.695694608660425,
+              50.83556090554685
+            ],
+            [
+              3.695690145082523,
+              50.83556032257661
+            ],
+            [
+              3.6956713835526287,
+              50.835557895592316
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.696835363490203,
+              50.83497363559143
+            ],
+            [
+              3.6964899556068977,
+              50.835196484560555
+            ],
+            [
+              3.6958508999199062,
+              50.83560539284267
+            ],
+            [
+              3.6956739583555165,
+              50.835564975527035
+            ],
+            [
+              3.694528029475748,
+              50.836223609578646
+            ],
+            [
+              3.694482180323351,
+              50.836230299895455
+            ],
+            [
+              3.6941842623356984,
+              50.8363305714109
+            ],
+            [
+              3.693781619399279,
+              50.83645921266946
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-04T03:49:53.273348"
+  },
+  {
+    "match_id": 339,
+    "municipality": "Lierde",
+    "permit_data": {
+      "id": 1048975,
+      "projectnummer": "2026140107",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Hoogstammige bomen vellen die geen deel uitmaken van een bos",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-02T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-03T00:00:00",
+      "vvo_huidige_toestand": "Lierde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "aDcwdVGNS1iWB6P5G6BH0w",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026140107",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026140107",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 27370.0,
+      "NR": "27",
+      "TYPE": "s",
+      "LENGTH": 845.264,
+      "GEMID": "239",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/239-D-006.sid",
+      "CEVI_OID": 27343,
+      "GEMEENTE": "St.-Martens-Lierde",
+      "DETAILPLAN": "239-D-006",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.8079262086620087,
+              50.807785075453985
+            ],
+            [
+              3.8079239734690806,
+              50.80749257056479
+            ],
+            [
+              3.807852244049467,
+              50.80749694735045
+            ],
+            [
+              3.8077583847096568,
+              50.80749509618319
+            ],
+            [
+              3.807122556832031,
+              50.80753885549894
+            ],
+            [
+              3.8071921317094337,
+              50.807963950614244
+            ],
+            [
+              3.807362229168621,
+              50.80876182380758
+            ],
+            [
+              3.8075519359432826,
+              50.808774139482715
+            ],
+            [
+              3.8079262086620087,
+              50.807785075453985
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.8045204053684087,
+              50.80823246143927
+            ],
+            [
+              3.8028889844845204,
+              50.80807510663436
+            ],
+            [
+              3.8025434330976045,
+              50.808064168290485
+            ],
+            [
+              3.80197178388468,
+              50.80814716610997
+            ],
+            [
+              3.8011316571006275,
+              50.80895665169499
+            ],
+            [
+              3.800839274910051,
+              50.80923800858454
+            ],
+            [
+              3.800746527607938,
+              50.80934533732891
+            ],
+            [
+              3.8006138069215822,
+              50.809582269028034
+            ],
+            [
+              3.8004397842833235,
+              50.80990707602975
+            ],
+            [
+              3.8003126168434314,
+              50.81013824029761
+            ],
+            [
+              3.7996726276873285,
+              50.81012238944014
+            ],
+            [
+              3.798787819791455,
+              50.810083328091046
+            ],
+            [
+              3.798427931365934,
+              50.81004681187695
+            ],
+            [
+              3.7980188999883944,
+              50.80999035512259
+            ]
+          ],
+          [
+            [
+              3.8044102004461355,
+              50.80766059394857
+            ],
+            [
+              3.80477804226677,
+              50.80764266140914
+            ],
+            [
+              3.8053782373155958,
+              50.80761889089182
+            ],
+            [
+              3.805870498207364,
+              50.80759691621907
+            ],
+            [
+              3.806551216801346,
+              50.80756888991603
+            ],
+            [
+              3.8068695958937164,
+              50.80755766745417
+            ],
+            [
+              3.8072207965037355,
+              50.80755471277302
+            ],
+            [
+              3.8075976433885255,
+              50.80754840332394
+            ],
+            [
+              3.8079251518908244,
+              50.807538380453686
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-04T03:49:53.273372"
+  },
+  {
+    "match_id": 340,
+    "municipality": "Zottegem",
+    "permit_data": {
+      "id": 1048990,
+      "projectnummer": "2026140181",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Handelingen in of aan een gebouw, zonder volume- of oppervlaktewijziging",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-02T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-03T00:00:00",
+      "vvo_huidige_toestand": "Zottegem",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "DvE0ZF-PRv-M7ZYRGyXwAQ",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026140181",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026140181",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": null,
+      "NR": "25",
+      "TYPE": "A",
+      "LENGTH": null,
+      "GEMID": "291",
+      "PLANID": "291-D-001",
+      "CEVI_OID": 14537,
+      "GEMEENTE": "Zottegem",
+      "DETAILPLAN": null,
+      "TYPE_LABEL": "Afschaffing",
+      "bron_bestand": "wijzigingen",
+      "IDWIJZIGIN": "291-00042",
+      "DATUM": "1947-12-08T01:00:00",
+      "LINK": "https://geodiensten.oost-vlaanderen.be/Bijlagen/Wijzigingen/291-00042-01.pdf"
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.817046439419614,
+              50.869904232156664
+            ],
+            [
+              3.816994895128544,
+              50.86989594431642
+            ],
+            [
+              3.8169732266989422,
+              50.870024602044914
+            ],
+            [
+              3.816949515482964,
+              50.87016873942555
+            ],
+            [
+              3.817005535498536,
+              50.87017215790551
+            ],
+            [
+              3.8170206016633976,
+              50.87007344982492
+            ],
+            [
+              3.8170277413682148,
+              50.87002674589748
+            ],
+            [
+              3.817047573787719,
+              50.86990441727753
+            ],
+            [
+              3.817046439419614,
+              50.869904232156664
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.8167618944249306,
+              50.86989366679313
+            ],
+            [
+              3.8171094496174396,
+              50.8699289071995
+            ],
+            [
+              3.817592387483176,
+              50.86997636948682
+            ],
+            [
+              3.817667390315556,
+              50.8699836748515
+            ],
+            [
+              3.8177497042050716,
+              50.869992173228795
+            ],
+            [
+              3.8178393170130334,
+              50.87000302331867
+            ],
+            [
+              3.8179471885384717,
+              50.870018594031244
+            ],
+            [
+              3.8179690009716185,
+              50.87003260335655
+            ],
+            [
+              3.818021770934395,
+              50.87006182273659
+            ],
+            [
+              3.8181949460619222,
+              50.87013100733771
+            ],
+            [
+              3.8186999185809247,
+              50.870330381845804
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-04T03:49:53.273393"
   }
 ]
