@@ -101026,5 +101026,532 @@
       }
     ],
     "validated_at": "2026-12-09T15:51:54.393641"
+  },
+  {
+    "match_id": 356,
+    "municipality": "Maarkedal",
+    "permit_data": {
+      "id": 1032929,
+      "projectnummer": "2026108337",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Functiewijziging",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-09T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-10T00:00:00",
+      "vvo_huidige_toestand": "Maarkedal",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "BfrQHLfwS_-EzJeQ7710XQ",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026108337",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026108337",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": null,
+      "NR": "88",
+      "TYPE": "A",
+      "LENGTH": null,
+      "GEMID": "066",
+      "PLANID": "066-D-004",
+      "CEVI_OID": 14732,
+      "GEMEENTE": "Etikhove",
+      "DETAILPLAN": null,
+      "TYPE_LABEL": "Afschaffing",
+      "bron_bestand": "wijzigingen",
+      "IDWIJZIGIN": "066-00009",
+      "DATUM": "1848-11-30T01:00:00",
+      "LINK": "https://geodiensten.oost-vlaanderen.be/Bijlagen/Wijzigingen/066-00009-01.pdf"
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6219565644836056,
+              50.8049704789962
+            ],
+            [
+              3.621956644251907,
+              50.804969922119895
+            ],
+            [
+              3.6219229287152293,
+              50.804977465860645
+            ],
+            [
+              3.62177963752809,
+              50.805009528897756
+            ],
+            [
+              3.6216382255492485,
+              50.80504117220827
+            ],
+            [
+              3.6215779702735076,
+              50.80505465104045
+            ],
+            [
+              3.6213158334165487,
+              50.80511331310084
+            ],
+            [
+              3.6212617714415076,
+              50.80512541080985
+            ],
+            [
+              3.620066634843883,
+              50.805392820839565
+            ],
+            [
+              3.620059074272788,
+              50.805394516649436
+            ],
+            [
+              3.620123010280521,
+              50.805507435493766
+            ],
+            [
+              3.621642243227945,
+              50.80516799372549
+            ],
+            [
+              3.6218406209498704,
+              50.80512366861781
+            ],
+            [
+              3.621936043699694,
+              50.805102349499094
+            ],
+            [
+              3.621937749876594,
+              50.80510211763157
+            ],
+            [
+              3.6219399110054664,
+              50.805101825730524
+            ],
+            [
+              3.6219565644836056,
+              50.8049704789962
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.6209251940589735,
+              50.80468272749606
+            ],
+            [
+              3.6208044564691932,
+              50.80491490107491
+            ],
+            [
+              3.620595004143636,
+              50.80532034780954
+            ],
+            [
+              3.620456366761722,
+              50.80564280376456
+            ],
+            [
+              3.62036368258264,
+              50.805835752374385
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-10T17:36:46.699488"
+  },
+  {
+    "match_id": 357,
+    "municipality": "Kruisem",
+    "permit_data": {
+      "id": 1049507,
+      "projectnummer": "2026138529",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verwijderen van vrijstaande gebouwen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-09T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-10T00:00:00",
+      "vvo_huidige_toestand": "Kruisem",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "MPrm7tfJSjWzZDl2x51JIQ",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026138529",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026138529",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 12542.0,
+      "NR": "52",
+      "TYPE": "c",
+      "LENGTH": 486.14,
+      "GEMID": "109",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/109-D-012.sid",
+      "CEVI_OID": 12526,
+      "GEMEENTE": "Kruishoutem",
+      "DETAILPLAN": "109-D-012",
+      "TYPE_LABEL": "chemin",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.509882831385237,
+              50.90788622195157
+            ],
+            [
+              3.509828072962649,
+              50.90786843520123
+            ],
+            [
+              3.5098161859213226,
+              50.90786922035265
+            ],
+            [
+              3.509815175207632,
+              50.907869284885635
+            ],
+            [
+              3.509460686209254,
+              50.9078926296347
+            ],
+            [
+              3.509157379692945,
+              50.9079286729047
+            ],
+            [
+              3.5090033701208596,
+              50.907954624131634
+            ],
+            [
+              3.5087693600175394,
+              50.907994068072036
+            ],
+            [
+              3.508227937720581,
+              50.90812125958192
+            ],
+            [
+              3.507826582438828,
+              50.90825623517005
+            ],
+            [
+              3.5078248416108244,
+              50.90826510449592
+            ],
+            [
+              3.5078225987286142,
+              50.90827654127186
+            ],
+            [
+              3.5078209841537795,
+              50.90828472828571
+            ],
+            [
+              3.5078146473267857,
+              50.90831705470256
+            ],
+            [
+              3.5078207251569826,
+              50.9083229157269
+            ],
+            [
+              3.508205466302638,
+              50.90869368335302
+            ],
+            [
+              3.508352107408875,
+              50.908834982283494
+            ],
+            [
+              3.5083900371098156,
+              50.9088765058622
+            ],
+            [
+              3.5090740470873394,
+              50.908274257600155
+            ],
+            [
+              3.5099087067334267,
+              50.90791126826724
+            ],
+            [
+              3.509930592905722,
+              50.907901746018084
+            ],
+            [
+              3.509882831385237,
+              50.90788622195157
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.508425606503412,
+              50.907890361273644
+            ],
+            [
+              3.5087686003231595,
+              50.90787780528943
+            ],
+            [
+              3.509045469217724,
+              50.90787287805994
+            ],
+            [
+              3.5095087884822216,
+              50.90789596778278
+            ],
+            [
+              3.5098106791144357,
+              50.90792598763587
+            ],
+            [
+              3.5101777530321225,
+              50.907899696960264
+            ],
+            [
+              3.510289697226931,
+              50.90789240305475
+            ],
+            [
+              3.5113482795832227,
+              50.90783986726517
+            ],
+            [
+              3.511911600368675,
+              50.907806890168644
+            ],
+            [
+              3.512482443490084,
+              50.90776353503847
+            ],
+            [
+              3.513424462728651,
+              50.907669569511185
+            ],
+            [
+              3.514254304974993,
+              50.90759564119029
+            ],
+            [
+              3.514945301148544,
+              50.90759718581164
+            ],
+            [
+              3.515299057654523,
+              50.90759743761542
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-10T17:36:46.699550"
+  },
+  {
+    "match_id": 358,
+    "municipality": "Maarkedal",
+    "permit_data": {
+      "id": 1051135,
+      "projectnummer": "2026143293",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Verbouwen en/of uitbreiden met functiewijziging, maar zonder wijziging van het aantal woongelegenheden",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-09T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-10T00:00:00",
+      "vvo_huidige_toestand": "Maarkedal",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "UvL76IU5QO6S4MjQgYMVbg",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026143293",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026143293",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 7872.0,
+      "NR": "143",
+      "TYPE": "s",
+      "LENGTH": 613.763,
+      "GEMID": "066",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/066-D-009.sid",
+      "CEVI_OID": 7859,
+      "GEMEENTE": "Etikhove",
+      "DETAILPLAN": "066-D-009",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6456973661404604,
+              50.78853987478328
+            ],
+            [
+              3.6455484080984086,
+              50.788452084925225
+            ],
+            [
+              3.645548236131365,
+              50.7884522007355
+            ],
+            [
+              3.6452806510575444,
+              50.78862615309044
+            ],
+            [
+              3.645443499418136,
+              50.78872466424042
+            ],
+            [
+              3.645301775814807,
+              50.78884642349506
+            ],
+            [
+              3.6455332046895257,
+              50.788974970973115
+            ],
+            [
+              3.645952021382521,
+              50.78868995207761
+            ],
+            [
+              3.645736018352069,
+              50.788562651273764
+            ],
+            [
+              3.6456973661404604,
+              50.78853987478328
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.645744454893393,
+              50.78854273004182
+            ],
+            [
+              3.6454400042660127,
+              50.788723963028154
+            ],
+            [
+              3.6452755582384886,
+              50.78883652276773
+            ],
+            [
+              3.6450423482150596,
+              50.78902167076741
+            ],
+            [
+              3.645060363673854,
+              50.789039166082
+            ],
+            [
+              3.6450583740774016,
+              50.78904958409003
+            ],
+            [
+              3.645000848335828,
+              50.78910485780747
+            ],
+            [
+              3.645307538339719,
+              50.78937330277747
+            ],
+            [
+              3.645695288971928,
+              50.78972105473099
+            ],
+            [
+              3.6460578059594098,
+              50.79004547159224
+            ],
+            [
+              3.645415287080348,
+              50.790452927683035
+            ],
+            [
+              3.6454881078264267,
+              50.791068766325154
+            ],
+            [
+              3.6454841314868465,
+              50.79108960236219
+            ],
+            [
+              3.6452610265868044,
+              50.79133044095805
+            ],
+            [
+              3.645032309155765,
+              50.79157935802592
+            ],
+            [
+              3.644831192759068,
+              50.79181685505755
+            ],
+            [
+              3.6445575057484456,
+              50.79213618697374
+            ],
+            [
+              3.6442720993222073,
+              50.792504120778325
+            ],
+            [
+              3.6440660598706662,
+              50.79270450022956
+            ],
+            [
+              3.643871548745832,
+              50.792749655207984
+            ],
+            [
+              3.6432532789721064,
+              50.79288490239652
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-10T17:36:46.699595"
   }
 ]
