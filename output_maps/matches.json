@@ -106034,5 +106034,178 @@
       }
     ],
     "validated_at": "2026-12-12T17:39:32.474570"
+  },
+  {
+    "match_id": 370,
+    "municipality": "Zottegem",
+    "permit_data": {
+      "id": 1051886,
+      "projectnummer": "2026144455",
+      "project_type_code": "OMV2017_MELDING",
+      "handeling_omschrijving": "Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Melding omgevingsproject",
+      "datum_indiening": "2026-12-12T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-13T00:00:00",
+      "vvo_huidige_toestand": "Zottegem",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "67-dfx59S-qHerIlXFZVrg",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026144455",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026144455",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 28670.0,
+      "NR": "4",
+      "TYPE": "c",
+      "LENGTH": 663.584,
+      "GEMID": "250",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/250-D-007.sid",
+      "CEVI_OID": 28643,
+      "GEMEENTE": "Velzeke-Ruddershove",
+      "DETAILPLAN": "250-D-007",
+      "TYPE_LABEL": "chemin",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.7791576950479553,
+              50.88314221366811
+            ],
+            [
+              3.7791178246358097,
+              50.88312480732626
+            ],
+            [
+              3.7791106853406307,
+              50.88313204417264
+            ],
+            [
+              3.7784659476646354,
+              50.883787042262156
+            ],
+            [
+              3.778863034123452,
+              50.883969207815234
+            ],
+            [
+              3.7795338549391464,
+              50.883319138882364
+            ],
+            [
+              3.7795363436727554,
+              50.88331672414171
+            ],
+            [
+              3.779542845866111,
+              50.88331042799426
+            ],
+            [
+              3.77923784568199,
+              50.883177217150106
+            ],
+            [
+              3.779165510749359,
+              50.88314563301021
+            ],
+            [
+              3.7791576950479553,
+              50.88314221366811
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.7727474911472867,
+              50.880728548355876
+            ],
+            [
+              3.773049122088445,
+              50.88092245151008
+            ],
+            [
+              3.7738518306789572,
+              50.88118378942181
+            ],
+            [
+              3.7743184726187833,
+              50.88136693590818
+            ],
+            [
+              3.774628906111696,
+              50.8815898514836
+            ],
+            [
+              3.7748711247282136,
+              50.88170232898146
+            ],
+            [
+              3.775648125137032,
+              50.88197047713941
+            ],
+            [
+              3.776231650352655,
+              50.88218317782868
+            ],
+            [
+              3.7771272380742595,
+              50.88249131676075
+            ],
+            [
+              3.7775066633730976,
+              50.882619544402274
+            ],
+            [
+              3.7775943413663926,
+              50.88263968645936
+            ],
+            [
+              3.7777441420250883,
+              50.882672888312136
+            ],
+            [
+              3.77865286139138,
+              50.88295790335423
+            ],
+            [
+              3.7797280445869887,
+              50.88340946555267
+            ],
+            [
+              3.780213049715211,
+              50.8835926803028
+            ],
+            [
+              3.78056193071889,
+              50.88367438957404
+            ],
+            [
+              3.7806297678688585,
+              50.88367009401313
+            ],
+            [
+              3.7808366645058014,
+              50.88367924160393
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-13T16:57:10.875656"
   }
 ]
