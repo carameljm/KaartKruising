@@ -116142,5 +116142,424 @@
       }
     ],
     "validated_at": "2026-12-23T09:29:13.077219"
+  },
+  {
+    "match_id": 404,
+    "municipality": "Zwalm",
+    "permit_data": {
+      "id": 1054380,
+      "projectnummer": "2026144364",
+      "project_type_code": "OMV2017_VK_NIEUW",
+      "handeling_omschrijving": "Slopen van niet vrijstaande gebouwen of constructies",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
+      "datum_indiening": "2026-12-23T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-24T00:00:00",
+      "vvo_huidige_toestand": "Zwalm",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "B_gRWs_RTRq6uofYfg1zMA",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026144364",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026144364",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 26825.0,
+      "NR": "12",
+      "TYPE": "c",
+      "LENGTH": 151.834,
+      "GEMID": "234",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/234-D-001.sid",
+      "CEVI_OID": 26797,
+      "GEMEENTE": "St.-Maria-Latem",
+      "DETAILPLAN": "234-D-001",
+      "TYPE_LABEL": "chemin",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.714726452321683,
+              50.887770532196825
+            ],
+            [
+              3.714999805701132,
+              50.88821659668505
+            ],
+            [
+              3.7156337087432774,
+              50.88809792389935
+            ],
+            [
+              3.715497018234088,
+              50.88764243532765
+            ],
+            [
+              3.7151038372243788,
+              50.887703680604034
+            ],
+            [
+              3.714726452321683,
+              50.887770532196825
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.7167318217846295,
+              50.887562835320225
+            ],
+            [
+              3.7163357762693483,
+              50.88758497327366
+            ],
+            [
+              3.7158828096100125,
+              50.88761606479046
+            ],
+            [
+              3.7156002976695914,
+              50.887642308234845
+            ],
+            [
+              3.7153211913673396,
+              50.887687112208276
+            ],
+            [
+              3.714693249324518,
+              50.88778444153102
+            ],
+            [
+              3.714608913805623,
+              50.88778860720277
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-24T09:45:58.003955"
+  },
+  {
+    "match_id": 405,
+    "municipality": "Lierde",
+    "permit_data": {
+      "id": 1056071,
+      "projectnummer": "2026148390",
+      "project_type_code": "OMV2017_VK_NIEUW",
+      "handeling_omschrijving": "Verwijderen van vrijstaande gebouwen",
+      "aanvrager": "Landmeter-Immo Gosseye (0782903133); Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
+      "datum_indiening": "2026-12-23T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-24T00:00:00",
+      "vvo_huidige_toestand": "Lierde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "DSVK0Z6WQYudjTUvWdH-Hw",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026148390",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026148390",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": null,
+      "NR": "52",
+      "TYPE": "A",
+      "LENGTH": null,
+      "GEMID": "239",
+      "PLANID": "239-D-003",
+      "CEVI_OID": 12232,
+      "GEMEENTE": "St.-Martens-Lierde",
+      "DETAILPLAN": null,
+      "TYPE_LABEL": "Afschaffing",
+      "bron_bestand": "wijzigingen",
+      "IDWIJZIGIN": "239-00026",
+      "DATUM": "1961-11-03T01:00:00",
+      "LINK": "https://geodiensten.oost-vlaanderen.be/Bijlagen/Wijzigingen/239-00026-01.pdf"
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.8142214028400963,
+              50.803064484040114
+            ],
+            [
+              3.8148038365438803,
+              50.802974828765024
+            ],
+            [
+              3.8148038372837947,
+              50.802974765839416
+            ],
+            [
+              3.814797526339319,
+              50.80297579684469
+            ],
+            [
+              3.8148139929990985,
+              50.802828935192835
+            ],
+            [
+              3.8148214696438787,
+              50.80272152358106
+            ],
+            [
+              3.8148390213730825,
+              50.80259336596841
+            ],
+            [
+              3.814872361120465,
+              50.80233862461372
+            ],
+            [
+              3.814912815947633,
+              50.802028889826296
+            ],
+            [
+              3.81471239284319,
+              50.802040933825936
+            ],
+            [
+              3.814696862103881,
+              50.80204186734367
+            ],
+            [
+              3.814300728004445,
+              50.802065733806614
+            ],
+            [
+              3.8142843234123602,
+              50.80227229744725
+            ],
+            [
+              3.8142214028400963,
+              50.803064484040114
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.814883924802715,
+              50.801983229621804
+            ],
+            [
+              3.8148808550981967,
+              50.80208867440318
+            ],
+            [
+              3.8147956473216125,
+              50.802958605636384
+            ],
+            [
+              3.814756226568524,
+              50.803355921792836
+            ],
+            [
+              3.814550087328598,
+              50.80346736108787
+            ],
+            [
+              3.813617173862874,
+              50.80395084667281
+            ],
+            [
+              3.8134091597445203,
+              50.804065752377255
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-24T09:45:58.003987"
+  },
+  {
+    "match_id": 406,
+    "municipality": "Geraardsbergen",
+    "permit_data": {
+      "id": 1056180,
+      "projectnummer": "2026148739",
+      "project_type_code": "OMV2017_VK_NIEUW",
+      "handeling_omschrijving": "Nieuwe verkaveling",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag nieuwe verkaveling",
+      "datum_indiening": "2026-12-23T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-24T00:00:00",
+      "vvo_huidige_toestand": "Geraardsbergen",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "jMvIT85FS9OmU96v8V4jfw",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026148739",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026148739",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 28826.0,
+      "NR": "19",
+      "TYPE": "s",
+      "LENGTH": 267.458,
+      "GEMID": "252",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/252-D-002.sid",
+      "CEVI_OID": 28797,
+      "GEMEENTE": "Viane",
+      "DETAILPLAN": "252-D-002",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.9222093939525453,
+              50.741163762995335
+            ],
+            [
+              3.9222012205128736,
+              50.74117110358914
+            ],
+            [
+              3.9221095904914063,
+              50.741128429863075
+            ],
+            [
+              3.9218732797892355,
+              50.74101840035786
+            ],
+            [
+              3.921840783363567,
+              50.74103888134567
+            ],
+            [
+              3.9220767555247464,
+              50.74114875679691
+            ],
+            [
+              3.92132936723799,
+              50.74161146699429
+            ],
+            [
+              3.9216607661990524,
+              50.74171195346645
+            ],
+            [
+              3.921693309387772,
+              50.74168958482475
+            ],
+            [
+              3.92173079519437,
+              50.741671909785765
+            ],
+            [
+              3.9224111674265743,
+              50.741321468689165
+            ],
+            [
+              3.9224403119001976,
+              50.74133332051911
+            ],
+            [
+              3.9228048432105034,
+              50.74101175420123
+            ],
+            [
+              3.9226787236380884,
+              50.74096062500977
+            ],
+            [
+              3.9227407957926834,
+              50.74090480908458
+            ],
+            [
+              3.9225804092158363,
+              50.74083075092561
+            ],
+            [
+              3.9222093939525453,
+              50.741163762995335
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.923365020719137,
+              50.7417236153086
+            ],
+            [
+              3.922409727306368,
+              50.74134565418565
+            ],
+            [
+              3.9223881516897183,
+              50.74130964648721
+            ],
+            [
+              3.922321093141138,
+              50.74125492202573
+            ],
+            [
+              3.922152110674294,
+              50.74116272483999
+            ],
+            [
+              3.9218447561668377,
+              50.74102480209393
+            ],
+            [
+              3.9217502266563966,
+              50.74097808594429
+            ],
+            [
+              3.921553763352186,
+              50.740895053470446
+            ],
+            [
+              3.921120256713986,
+              50.74096409254883
+            ],
+            [
+              3.9203814660876453,
+              50.74106209308953
+            ],
+            [
+              3.920048754719966,
+              50.74109442765457
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-24T09:45:58.004025"
   }
 ]
