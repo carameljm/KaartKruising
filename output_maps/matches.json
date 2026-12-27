@@ -116973,5 +116973,375 @@
       }
     ],
     "validated_at": "2026-12-25T09:48:05.737999"
+  },
+  {
+    "match_id": 409,
+    "municipality": "Oudenaarde",
+    "permit_data": {
+      "id": 1027799,
+      "projectnummer": "2026099391",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Het reli\u00ebf van de bodem aanmerkelijk wijzigen; Nieuwbouw van bijgebouwen, niet-overdekte lage constructies en andere handelingen; Verbouwen en/of uitbreiden van bijgebouwen, niet-overdekte lage constructies of wijzigen van andere beperkte handelingen; Verwijderen van vrijstaande bijgebouwen, niet-overdekte lage constructies of andere beperkte handelingen; Verwijderen van vrijstaande gebouwen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-25T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-27T00:00:00",
+      "vvo_huidige_toestand": "Oudenaarde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "CrenVUACT9-eLfyH66C1Rw",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026099391",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026099391",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": null,
+      "NR": "36",
+      "TYPE": "A",
+      "LENGTH": null,
+      "GEMID": "091",
+      "PLANID": "091-D-004",
+      "CEVI_OID": 4352,
+      "GEMEENTE": "Heurne",
+      "DETAILPLAN": null,
+      "TYPE_LABEL": "Afschaffing",
+      "bron_bestand": "wijzigingen",
+      "IDWIJZIGIN": "091-00016",
+      "DATUM": "1999-06-17T02:00:00",
+      "LINK": "https://geodiensten.oost-vlaanderen.be/Bijlagen/Wijzigingen/091-00016-01.pdf"
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6255390550009676,
+              50.88132149126236
+            ],
+            [
+              3.625566825247339,
+              50.88133479216349
+            ],
+            [
+              3.6256813758326834,
+              50.88138966279399
+            ],
+            [
+              3.6257469582474084,
+              50.881421083676464
+            ],
+            [
+              3.625761217270234,
+              50.88142790727506
+            ],
+            [
+              3.625762050632966,
+              50.88142732820396
+            ],
+            [
+              3.6262778870472987,
+              50.88107228911915
+            ],
+            [
+              3.626319119027988,
+              50.881043916959
+            ],
+            [
+              3.6264264803724235,
+              50.88097001542669
+            ],
+            [
+              3.6265047924050684,
+              50.88091610353498
+            ],
+            [
+              3.626533926774736,
+              50.88089610534428
+            ],
+            [
+              3.6264236100458374,
+              50.88070539831672
+            ],
+            [
+              3.6264004604747435,
+              50.88072165855283
+            ],
+            [
+              3.626390191389452,
+              50.88072854283278
+            ],
+            [
+              3.6262228555060516,
+              50.880845198684675
+            ],
+            [
+              3.6261658109243635,
+              50.88088504981666
+            ],
+            [
+              3.626042750241741,
+              50.8809686328431
+            ],
+            [
+              3.6259129938891244,
+              50.88105954509952
+            ],
+            [
+              3.6255390550009676,
+              50.88132149126236
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.626663742454999,
+              50.88108915862302
+            ],
+            [
+              3.6259926340185475,
+              50.88020183560014
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-27T09:45:12.880917"
+  },
+  {
+    "match_id": 410,
+    "municipality": "Oudenaarde",
+    "permit_data": {
+      "id": 1052735,
+      "projectnummer": "2026140856",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Bouwen of herbouwen; Nieuwbouw van bijgebouwen en niet overdekte lage constructie; Slopen van niet vrijstaande gebouwen of constructies; Verwijderen van vrijstaande gebouwen",
+      "aanvrager": "Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-26T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2026-12-27T00:00:00",
+      "vvo_huidige_toestand": "Oudenaarde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "8hze6XC-SkCYatxwRLFmWg",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026140856",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026140856",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 18432.0,
+      "NR": "7",
+      "TYPE": "c",
+      "LENGTH": 1111.705,
+      "GEMID": "156",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/156-D-001.sid",
+      "CEVI_OID": 18408,
+      "GEMEENTE": "Mullem",
+      "DETAILPLAN": "156-D-001",
+      "TYPE_LABEL": "chemin",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6288202758121324,
+              50.90080593716714
+            ],
+            [
+              3.628585242476059,
+              50.90080101408907
+            ],
+            [
+              3.6285669359476085,
+              50.901049871839014
+            ],
+            [
+              3.628566764463604,
+              50.9010535386051
+            ],
+            [
+              3.62856661483981,
+              50.90105672005867
+            ],
+            [
+              3.628825049283928,
+              50.901063480582636
+            ],
+            [
+              3.628906660827814,
+              50.90106562152179
+            ],
+            [
+              3.628921598201616,
+              50.90088888581998
+            ],
+            [
+              3.628922854143557,
+              50.90086961056455
+            ],
+            [
+              3.628926890453299,
+              50.90080737248643
+            ],
+            [
+              3.6288202758121324,
+              50.90080593716714
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.631191720125185,
+              50.90108660228492
+            ],
+            [
+              3.629947185207489,
+              50.901096169038674
+            ],
+            [
+              3.629894061755495,
+              50.90109467629226
+            ],
+            [
+              3.628861029810898,
+              50.90105688652822
+            ],
+            [
+              3.6280039924231247,
+              50.90101556280404
+            ],
+            [
+              3.6278119639467983,
+              50.900990015088446
+            ],
+            [
+              3.627214383154957,
+              50.90076605666926
+            ],
+            [
+              3.6269204516171905,
+              50.90069466814717
+            ],
+            [
+              3.6263569100034863,
+              50.90063664213917
+            ],
+            [
+              3.626080537338608,
+              50.90061403601409
+            ],
+            [
+              3.6253388081968003,
+              50.90046680205495
+            ],
+            [
+              3.6250006650336566,
+              50.900410195065675
+            ],
+            [
+              3.6244538965738706,
+              50.90033488150523
+            ],
+            [
+              3.624032632758748,
+              50.90031946525511
+            ],
+            [
+              3.623517472800484,
+              50.90033126574877
+            ],
+            [
+              3.622954521596177,
+              50.90035203102504
+            ],
+            [
+              3.6225616945108152,
+              50.90039241630764
+            ],
+            [
+              3.622049693423372,
+              50.90055141009643
+            ],
+            [
+              3.621208614487816,
+              50.90089025409384
+            ],
+            [
+              3.6205579239276933,
+              50.90066592375511
+            ],
+            [
+              3.620166429684336,
+              50.90039224980981
+            ],
+            [
+              3.6197132830923944,
+              50.90007762035671
+            ],
+            [
+              3.619666249015243,
+              50.90003907692762
+            ],
+            [
+              3.6193710186076347,
+              50.89993521141027
+            ],
+            [
+              3.619040548303688,
+              50.8998577760939
+            ],
+            [
+              3.6187778602964884,
+              50.89978193030548
+            ],
+            [
+              3.618424420776242,
+              50.8996510369359
+            ],
+            [
+              3.6181433738359683,
+              50.89946266089231
+            ],
+            [
+              3.6179704418792116,
+              50.89927497399489
+            ],
+            [
+              3.6178400452383594,
+              50.89917795232675
+            ],
+            [
+              3.6176627644214805,
+              50.899033116885384
+            ],
+            [
+              3.6171933045066833,
+              50.89870910100773
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2026-12-27T09:45:12.880941"
   }
 ]
