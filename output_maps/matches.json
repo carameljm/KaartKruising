@@ -119073,5 +119073,154 @@
       }
     ],
     "validated_at": "2026-12-31T10:04:28.294310"
+  },
+  {
+    "match_id": 417,
+    "municipality": "Oudenaarde",
+    "permit_data": {
+      "id": 1056163,
+      "projectnummer": "2026146958",
+      "project_type_code": "OMV2019_AANVRAAG",
+      "handeling_omschrijving": "Bouwen of herbouwen",
+      "aanvrager": "Banana Build (1032655961); Natuurlijk perso(o)n(en)",
+      "omschrijving_projecttype": "Aanvraag omgevingsproject",
+      "datum_indiening": "2026-12-31T00:00:00",
+      "huidige_toestand": "In behandeling (in eerste aanleg)",
+      "datum_huidige_toestand": "2027-01-01T00:00:00",
+      "vvo_huidige_toestand": "Oudenaarde",
+      "fase_huidige_toestand": "Eerste Aanleg",
+      "voorwerp_uuid": "Rs5MbyFJT6uyyyfBbldGkA",
+      "project_link": "https://omgevingsloket.omgeving.vlaanderen.be?project=2026146958",
+      "inzageloket_link": "https://omgevingsloketinzage.omgeving.vlaanderen.be/2026146958",
+      "inzage_status": "Nog niet gevalideerd op Inzageloket"
+    },
+    "road_data": {
+      "ID": 19209.0,
+      "NR": "31",
+      "TYPE": "s",
+      "LENGTH": 326.471,
+      "GEMID": "162",
+      "PLANID": "https://geodiensten.oost-vlaanderen.be/Bijlagen/detail/162-D-004.sid",
+      "CEVI_OID": 19183,
+      "GEMEENTE": "Nederename",
+      "DETAILPLAN": "162-D-004",
+      "TYPE_LABEL": "sentier",
+      "bron_bestand": "buurtwegen",
+      "IDWIJZIGIN": null,
+      "DATUM": "NaT",
+      "LINK": null
+    },
+    "road_count": 1,
+    "permit_geom": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              3.6393325566801322,
+              50.862452887167585
+            ],
+            [
+              3.6393324869176875,
+              50.86245280582511
+            ],
+            [
+              3.639268201983843,
+              50.86248356551673
+            ],
+            [
+              3.6392669854917203,
+              50.862484151293636
+            ],
+            [
+              3.639266770906846,
+              50.862484248849604
+            ],
+            [
+              3.638837565694673,
+              50.86268885310135
+            ],
+            [
+              3.6388432241238737,
+              50.86269860636055
+            ],
+            [
+              3.638846980021157,
+              50.8627018930416
+            ],
+            [
+              3.638905111484435,
+              50.862752822568964
+            ],
+            [
+              3.6389595151487746,
+              50.86280049253321
+            ],
+            [
+              3.639010779729756,
+              50.86284541003289
+            ],
+            [
+              3.639513814850569,
+              50.862650451336386
+            ],
+            [
+              3.6393325566801322,
+              50.862452887167585
+            ]
+          ]
+        ]
+      ]
+    },
+    "road_geoms": [
+      {
+        "type": "MultiLineString",
+        "coordinates": [
+          [
+            [
+              3.639483466298936,
+              50.86265484322727
+            ],
+            [
+              3.6395157969382357,
+              50.86257739728998
+            ],
+            [
+              3.6395670313664317,
+              50.86246182476938
+            ],
+            [
+              3.639628692153649,
+              50.86238224332257
+            ],
+            [
+              3.639712398599098,
+              50.86229816351482
+            ],
+            [
+              3.6397606865035588,
+              50.86225442443699
+            ],
+            [
+              3.639782962978242,
+              50.86223486134522
+            ],
+            [
+              3.63977407688328,
+              50.862217423300514
+            ],
+            [
+              3.6384304317596334,
+              50.86112897566641
+            ],
+            [
+              3.6373906540469383,
+              50.86028577537325
+            ]
+          ]
+        ]
+      }
+    ],
+    "validated_at": "2027-01-01T10:35:26.296335"
   }
 ]
